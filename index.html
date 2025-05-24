@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Most Monumentally, Extraordinarily, Supremely, Utterly, Completely, Absolutely, Thoroughly, Immensely, Incredibly, Astoundingly Tedious Website in the Entire Universe of WebSim</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.158.0/build/three.module.js"
+      }
+    }
+    </script>
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="loading-text">
+            <span>L</span><span>o</span><span>a</span><span>d</span><span>i</span><span>n</span><span>g</span>
+            <span>.</span><span>.</span><span>.</span>
+        </div>
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+        <div class="loading-percentage">0%</div>
+        <div class="loading-details">
+            <p>Initializing tedium protocols...</p>
+            <p>Loading dictionary of monotony...</p>
+            <p>Preparing repetitive content...</p>
+            <p>Calibrating boredom algorithms...</p>
+        </div>
+    </div>
+
+    <header class="tedious-header">
+        <nav class="tedious-nav">
+            <ul>
+                <li><a href="#section1" onclick="confirmNavigation('Section 1')">Section 1</a></li>
+                <li><a href="#section2" onclick="confirmNavigation('Section 2')">Section 2</a></li>
+                <li><a href="#section3" onclick="confirmNavigation('Section 3')">Section 3</a></li>
+                <li><a href="#section4" onclick="confirmNavigation('Section 4')">Section 4</a></li>
+                <li><a href="#section5" onclick="confirmNavigation('Section 5')">Section 5</a></li>
+            </ul>
+        </nav>
+        <h1 class="tedious-title">Welcome to the Most Tedious Website Ever Created</h1>
+        <p class="tedious-subtitle">Prepare yourself for an experience of unparalleled monotony and repetitive mundanity</p>
+    </header>
+
+    <main class="tedious-main">
+        <section id="welcome-section" class="tedious-section">
+            <h2>Welcome, Weary Visitor</h2>
+            <p>Before you can proceed to experience the full tedium of this website, you must first complete our mandatory registration process.</p>
+            <button id="start-registration" class="tedious-button">Begin Tedious Registration Process</button>
+        </section>
+
+        <section id="registration-form" class="tedious-section hidden">
+            <h2>Registration Form (Step 1 of 47)</h2>
+            <form id="tedious-form">
+                <div class="form-group">
+                    <label for="first-name">First Name (minimum 15 characters):</label>
+                    <input type="text" id="first-name" required minlength="15">
+                    <span class="char-counter">0/15</span>
+                </div>
+                <div class="form-group">
+                    <label for="middle-name">Middle Name (required):</label>
+                    <input type="text" id="middle-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="last-name">Last Name (minimum 20 characters):</label>
+                    <input type="text" id="last-name" required minlength="20">
+                    <span class="char-counter">0/20</span>
+                </div>
+                <div class="form-group">
+                    <label for="birth-date">Date of Birth (please enter in MM/DD/YYYY format exactly):</label>
+                    <input type="text" id="birth-date" required pattern="[0-9]{2}/[0-9]{2}/[0-9]{4}">
+                </div>
+                <div class="form-group">
+                    <label for="birth-time">Exact Time of Birth (HH:MM:SS AM/PM):</label>
+                    <input type="text" id="birth-time" required>
+                </div>
+                <div class="form-group">
+                    <label for="birth-hospital">Hospital Where You Were Born:</label>
+                    <input type="text" id="birth-hospital" required>
+                </div>
+                <div class="form-group">
+                    <label for="birth-doctor">Name of Doctor Who Delivered You:</label>
+                    <input type="text" id="birth-doctor" required>
+                </div>
+                <button type="button" id="form-continue" class="tedious-button" disabled>Continue to Step 2</button>
+            </form>
+        </section>
+
+        <section id="content-area" class="tedious-section hidden">
+            <div id="tedium-generator">
+                <h2>Infinite Tedium Generator</h2>
+                <div id="tedium-content"></div>
+                <button id="generate-more" class="tedious-button">Generate More Tedious Content</button>
+            </div>
+        </section>
+
+        <section id="interactive-tedium" class="tedious-section hidden">
+            <h2>Interactive Tedium Experience</h2>
+            <div class="tedious-game">
+                <p>Click the button exactly 1000 times to unlock the next section:</p>
+                <button id="click-counter-btn" class="tedious-button">Click Me!</button>
+                <div id="click-count">Clicks: 0 / 1000</div>
+                <div class="progress-bar">
+                    <div id="click-progress" class="progress-fill"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="tedious-footer">
+        <p>&copy; 2024 The Most Tedious Website Ever. All rights reserved. This website contains 47,392 words of tedious content and counting.</p>
+    </footer>
+
+    <div id="popup-overlay" class="popup-overlay hidden">
+        <div class="popup">
+            <h3>Confirmation Required</h3>
+            <p id="popup-text"></p>
+            <button id="popup-yes" class="tedious-button">Yes, I'm Sure</button>
+            <button id="popup-no" class="tedious-button">No, Cancel</button>
+        </div>
+    </div>
+
+    <audio id="background-music" loop>
+        <source src="background-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="tedium-generator.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+

@@ -1,0 +1,83 @@
+{
+  "adjectives": [
+    "tedious", "monotonous", "repetitive", "dull", "boring", "tiresome", "wearisome", "laborious",
+    "irksome", "humdrum", "dreary", "banal", "mind-numbing", "soul-crushing", "uninspiring",
+    "lackluster", "vapid", "insipid", "stale", "flat", "lifeless", "spiritless", "colorless",
+    "bland", "uninteresting", "dry", "arid", "sterile", "mechanical", "robotic", "automatic",
+    "routine", "mundane", "ordinary", "commonplace", "prosaic", "pedestrian", "run-of-the-mill",
+    "ho-hum", "same-old", "predictable", "formulaic", "clichéd", "trite", "hackneyed",
+    "tired", "worn-out", "stagnant", "sluggish", "slow", "dragging", "plodding", "crawling"
+  ],
+  "nouns": [
+    "paperwork", "documentation", "forms", "procedures", "protocols", "guidelines", "manuals",
+    "instructions", "directions", "specifications", "requirements", "regulations", "rules",
+    "policies", "standards", "criteria", "checklists", "inventories", "catalogs", "databases",
+    "spreadsheets", "reports", "summaries", "analyses", "reviews", "assessments", "evaluations",
+    "surveys", "questionnaires", "applications", "submissions", "registrations", "confirmations",
+    "verifications", "validations", "certifications", "authorizations", "permissions", "approvals",
+    "meetings", "conferences", "briefings", "presentations", "demonstrations", "training sessions",
+    "workshops", "seminars", "lectures", "discussions", "deliberations", "consultations"
+  ],
+  "activities": [
+    "filling out forms", "reading fine print", "waiting in queues", "listening to hold music",
+    "watching progress bars", "counting items", "sorting papers", "organizing files",
+    "updating records", "entering data", "copying information", "transcribing notes",
+    "proofreading documents", "reviewing submissions", "checking references", "verifying details",
+    "calculating totals", "measuring dimensions", "recording observations", "documenting processes",
+    "following procedures", "completing checklists", "attending meetings", "taking minutes",
+    "preparing reports", "writing summaries", "creating presentations", "updating databases",
+    "backing up files", "archiving documents", "cataloging items", "indexing information",
+    "cross-referencing data", "double-checking work", "triple-checking results", "validating inputs",
+    "confirming details", "acknowledging receipt", "scheduling appointments", "rescheduling meetings",
+    "postponing events", "canceling reservations", "rebooking flights", "updating calendars"
+  ],
+  "phrases": [
+    "as previously mentioned in the aforementioned documentation",
+    "in accordance with established protocols and procedures",
+    "pursuant to the guidelines outlined in section",
+    "with reference to the aforementioned specifications",
+    "as stipulated in the terms and conditions",
+    "in compliance with regulatory requirements",
+    "subject to approval by the appropriate authorities",
+    "pending review and verification of submitted materials",
+    "contingent upon completion of prerequisite forms",
+    "in consideration of the aforementioned factors",
+    "with due regard to established precedents",
+    "in light of recent developments and circumstances",
+    "taking into account all relevant variables",
+    "upon careful consideration of available options",
+    "after thorough examination of pertinent details",
+    "following comprehensive analysis of data",
+    "subsequent to completion of required procedures",
+    "prior to initiation of next phase activities",
+    "in preparation for upcoming deadlines",
+    "as a preliminary step in the overall process"
+  ],
+  "bureaucratic_terms": [
+    "administrative overhead", "procedural compliance", "regulatory framework", "systematic approach",
+    "standardized methodology", "comprehensive documentation", "detailed specifications", "thorough review",
+    "extensive evaluation", "rigorous assessment", "careful consideration", "meticulous planning",
+    "strategic implementation", "systematic coordination", "collaborative consultation", "comprehensive overview",
+    "detailed analysis", "thorough investigation", "extensive research", "comprehensive study",
+    "systematic examination", "careful scrutiny", "detailed inspection", "thorough verification",
+    "comprehensive validation", "systematic confirmation", "detailed documentation", "extensive reporting",
+    "comprehensive summary", "systematic organization", "detailed categorization", "thorough classification",
+    "extensive indexing", "comprehensive cataloging", "systematic archiving", "detailed record-keeping",
+    "thorough maintenance", "comprehensive updating", "systematic monitoring", "detailed tracking",
+    "extensive oversight", "comprehensive supervision", "systematic management", "detailed coordination"
+  ],
+  "time_wasters": [
+    "mandatory waiting periods", "cooling-off intervals", "processing delays", "review cycles",
+    "approval stages", "verification phases", "confirmation steps", "validation procedures",
+    "authentication processes", "authorization workflows", "clearance protocols", "screening measures",
+    "assessment periods", "evaluation timeframes", "consideration intervals", "deliberation phases",
+    "consultation periods", "feedback cycles", "revision rounds", "amendment processes",
+    "modification procedures", "update cycles", "maintenance windows", "downtime periods",
+    "service interruptions", "temporary suspensions", "scheduled breaks", "intermission periods",
+    "recess intervals", "pause durations", "standby modes", "holding patterns",
+    "queue positions", "waiting lists", "reservation systems", "booking procedures",
+    "scheduling conflicts", "calendar coordination", "timeline adjustments", "deadline extensions",
+    "postponement notifications", "delay announcements", "rescheduling requirements", "cancellation policies"
+  ]
+}
+

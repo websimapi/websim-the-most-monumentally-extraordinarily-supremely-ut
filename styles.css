@@ -1,0 +1,401 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier Prime', monospace;
+    background: linear-gradient(45deg, #f0f0f0, #e0e0e0, #d0d0d0, #c0c0c0);
+    background-size: 400% 400%;
+    animation: slowGradient 60s ease-in-out infinite;
+    color: #333;
+    line-height: 1.2;
+    overflow-x: hidden;
+}
+
+@keyframes slowGradient {
+    0% { background-position: 0% 50%; }
+    25% { background-position: 100% 50%; }
+    50% { background-position: 100% 100%; }
+    75% { background-position: 0% 100%; }
+    100% { background-position: 0% 50%; }
+}
+
+#loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loading-text {
+    font-size: 3em;
+    margin-bottom: 2em;
+}
+
+.loading-text span {
+    display: inline-block;
+    animation: bounce 2s infinite;
+}
+
+.loading-text span:nth-child(1) { animation-delay: 0s; }
+.loading-text span:nth-child(2) { animation-delay: 0.2s; }
+.loading-text span:nth-child(3) { animation-delay: 0.4s; }
+.loading-text span:nth-child(4) { animation-delay: 0.6s; }
+.loading-text span:nth-child(5) { animation-delay: 0.8s; }
+.loading-text span:nth-child(6) { animation-delay: 1s; }
+.loading-text span:nth-child(7) { animation-delay: 1.2s; }
+.loading-text span:nth-child(8) { animation-delay: 1.4s; }
+.loading-text span:nth-child(9) { animation-delay: 1.6s; }
+.loading-text span:nth-child(10) { animation-delay: 1.8s; }
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-10px); }
+    60% { transform: translateY(-5px); }
+}
+
+.progress-bar {
+    width: 80%;
+    height: 30px;
+    background: #ddd;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 1em 0;
+    border: 3px solid #999;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(45deg, #666, #888, #666);
+    width: 0%;
+    transition: width 0.5s ease;
+    background-size: 200% 200%;
+    animation: progressGradient 2s ease-in-out infinite;
+}
+
+@keyframes progressGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.loading-percentage {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 1em 0;
+}
+
+.loading-details {
+    text-align: center;
+    margin-top: 2em;
+}
+
+.loading-details p {
+    margin: 0.5em 0;
+    font-size: 1.2em;
+    animation: fade 3s ease-in-out infinite;
+}
+
+@keyframes fade {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}
+
+.tedious-header {
+    background: #e8e8e8;
+    padding: 2em;
+    text-align: center;
+    border-bottom: 5px solid #ccc;
+    animation: headerPulse 4s ease-in-out infinite;
+}
+
+@keyframes headerPulse {
+    0%, 100% { background-color: #e8e8e8; }
+    50% { background-color: #f0f0f0; }
+}
+
+.tedious-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2em;
+}
+
+.tedious-nav li {
+    margin: 0 2em;
+}
+
+.tedious-nav a {
+    text-decoration: none;
+    color: #666;
+    font-weight: bold;
+    padding: 1em 2em;
+    background: #ddd;
+    border-radius: 5px;
+    transition: all 2s ease;
+    display: block;
+}
+
+.tedious-nav a:hover {
+    background: #ccc;
+    transform: scale(0.98);
+}
+
+.tedious-title {
+    font-size: 2.5em;
+    margin: 1em 0;
+    animation: titleBlink 3s ease-in-out infinite;
+    text-shadow: 2px 2px 4px #999;
+}
+
+@keyframes titleBlink {
+    0%, 90%, 100% { opacity: 1; }
+    95% { opacity: 0.7; }
+}
+
+.tedious-subtitle {
+    font-size: 1.2em;
+    color: #777;
+    font-style: italic;
+}
+
+.tedious-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3em;
+}
+
+.tedious-section {
+    background: #f9f9f9;
+    margin: 3em 0;
+    padding: 3em;
+    border: 3px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    animation: sectionFloat 6s ease-in-out infinite;
+}
+
+@keyframes sectionFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+}
+
+.tedious-section h2 {
+    font-size: 2em;
+    margin-bottom: 1.5em;
+    color: #555;
+    text-align: center;
+    animation: textShimmer 4s ease-in-out infinite;
+}
+
+@keyframes textShimmer {
+    0%, 100% { color: #555; }
+    50% { color: #777; }
+}
+
+.tedious-button {
+    background: linear-gradient(45deg, #ddd, #eee, #ddd);
+    border: 3px solid #bbb;
+    padding: 1em 2em;
+    font-family: 'Courier Prime', monospace;
+    font-size: 1.1em;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 1s ease;
+    animation: buttonPulse 3s ease-in-out infinite;
+    margin: 1em;
+    min-width: 200px;
+}
+
+@keyframes buttonPulse {
+    0%, 100% { transform: scale(1); box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    50% { transform: scale(1.02); box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+}
+
+.tedious-button:hover {
+    background: linear-gradient(45deg, #ccc, #ddd, #ccc);
+    transform: scale(0.98);
+}
+
+.tedious-button:disabled {
+    background: #f0f0f0;
+    color: #999;
+    cursor: not-allowed;
+    animation: none;
+}
+
+.form-group {
+    margin: 2em 0;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 1em;
+    border: 3px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 1em;
+    background: #fafafa;
+    transition: all 1s ease;
+}
+
+.form-group input:focus {
+    border-color: #999;
+    background: #fff;
+    outline: none;
+    animation: inputGlow 2s ease-in-out infinite;
+}
+
+@keyframes inputGlow {
+    0%, 100% { box-shadow: 0 0 5px rgba(0,0,0,0.1); }
+    50% { box-shadow: 0 0 15px rgba(0,0,0,0.2); }
+}
+
+.char-counter {
+    position: absolute;
+    right: 10px;
+    bottom: -25px;
+    font-size: 0.9em;
+    color: #666;
+    animation: counterBlink 2s ease-in-out infinite;
+}
+
+@keyframes counterBlink {
+    0%, 100% { opacity: 0.7; }
+    50% { opacity: 1; }
+}
+
+.hidden {
+    display: none;
+}
+
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup {
+    background: #fff;
+    padding: 3em;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+    max-width: 500px;
+    animation: popupBounce 0.5s ease-out;
+}
+
+@keyframes popupBounce {
+    0% { transform: scale(0.3) rotate(-10deg); opacity: 0; }
+    50% { transform: scale(1.05) rotate(2deg); }
+    70% { transform: scale(0.95) rotate(-1deg); }
+    100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.tedious-game {
+    text-align: center;
+    padding: 2em;
+    background: #f0f0f0;
+    border-radius: 10px;
+    margin: 2em 0;
+}
+
+#click-count {
+    font-size: 1.5em;
+    margin: 1em 0;
+    font-weight: bold;
+    animation: countPulse 1s ease-in-out infinite;
+}
+
+@keyframes countPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.tedious-footer {
+    background: #e0e0e0;
+    padding: 2em;
+    text-align: center;
+    border-top: 3px solid #ccc;
+    margin-top: 5em;
+    animation: footerSway 8s ease-in-out infinite;
+}
+
+@keyframes footerSway {
+    0%, 100% { transform: skew(0deg); }
+    25% { transform: skew(0.5deg); }
+    50% { transform: skew(0deg); }
+    75% { transform: skew(-0.5deg); }
+}
+
+#tedium-content {
+    min-height: 200px;
+    padding: 2em;
+    background: #fafafa;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin: 2em 0;
+    animation: contentShift 10s ease-in-out infinite;
+}
+
+@keyframes contentShift {
+    0%, 100% { background-color: #fafafa; }
+    25% { background-color: #f5f5f5; }
+    50% { background-color: #f0f0f0; }
+    75% { background-color: #f5f5f5; }
+}
+
+/* Extremely tedious scrollbar styling */
+::-webkit-scrollbar {
+    width: 20px;
+    height: 20px;
+}
+
+::-webkit-scrollbar-track {
+    background: linear-gradient(45deg, #ddd, #eee, #ddd);
+    animation: scrollTrack 5s ease-in-out infinite;
+}
+
+@keyframes scrollTrack {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #bbb, #ccc, #bbb);
+    border-radius: 10px;
+    border: 2px solid #aaa;
+    animation: scrollThumb 3s ease-in-out infinite;
+}
+
+@keyframes scrollThumb {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
