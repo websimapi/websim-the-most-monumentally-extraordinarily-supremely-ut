@@ -73,16 +73,23 @@ function confirmNavigation(section) {
     popupText.textContent = `Are you absolutely, completely, and utterly certain that you want to navigate to ${section}? This action will require additional confirmation steps.`;
     overlay.classList.remove('hidden');
     
-    document.getElementById('popup-yes').onclick = () => {
+    // Remove any existing event listeners to prevent duplicates
+    const yesBtn = document.getElementById('popup-yes');
+    const noBtn = document.getElementById('popup-no');
+    
+    yesBtn.onclick = null;
+    noBtn.onclick = null;
+    
+    yesBtn.addEventListener('click', () => {
         overlay.classList.add('hidden');
         setTimeout(() => {
             alert('Navigation request has been submitted for processing. Please allow 3-5 business days for approval.');
         }, 1000);
-    };
+    });
     
-    document.getElementById('popup-no').onclick = () => {
+    noBtn.addEventListener('click', () => {
         overlay.classList.add('hidden');
-    };
+    });
 }
 
 // Form validation with excessive requirements
@@ -361,6 +368,16 @@ document.addEventListener('DOMContentLoaded', async () => {
     setupFormValidation();
     setupClickGame();
     
+    // Setup navigation links with proper event listeners
+    const navLinks = document.querySelectorAll('.tedious-nav a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const section = link.textContent;
+            confirmNavigation(section);
+        });
+    });
+    
     // Start registration button
     document.getElementById('start-registration').addEventListener('click', () => {
         document.getElementById('welcome-section').classList.add('hidden');
@@ -405,4 +422,3 @@ window.tediousWebsite = {
     userInput: userTediumInput,
     tediousData: tediousData
 };
-
